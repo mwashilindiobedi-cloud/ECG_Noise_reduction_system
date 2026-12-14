@@ -1,5 +1,6 @@
 
 # ECG Signal Noise Reduction System
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wigilyanyanda-boop/ECG-Noise-Reduction-System/blob/main/ECG_Noise_Reduction_System.ipynb)
 
 ## Project Title
 
